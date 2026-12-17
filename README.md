@@ -77,6 +77,7 @@ The retrieved information is then passed to the Groq-powered LLM, which processe
 ### Deployment
 
 * Vercel
+* Render
 
 ## Project Structure
 
